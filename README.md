@@ -4,8 +4,8 @@ This was my first Personal Security Audit. I checked my personal accounts, ident
 
 ## Audit Report
 
-You can read my full report here:
-[Download My Personal Security Audit (PDF)](https://github.com/giorgiq888/My-First-Personal-Audit/raw/refs/heads/main/My%20first%20Personal%20security%20audit%20report..pdf)
+You can check my full report here: <br>👉
+[Check My Personal Security Audit (PDF)](https://github.com/giorgiq888/My-First-Personal-Audit/raw/refs/heads/main/My%20first%20Personal%20security%20audit%20report..pdf)
 
 ## What I Did
 
