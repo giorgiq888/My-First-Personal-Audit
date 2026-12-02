@@ -1,2 +1,20 @@
-# My-First-Personal-Audit
-My first Personal Security Audit. I checked my online accounts, looked for security risks, and worked on improving my digital security.
+# My First Personal Security Audit
+
+This was my first Personal Security Audit. I checked my personal accounts, identified security risks, and took steps to improve my digital security.
+
+## Audit Report
+
+You can read my full report here:
+
+
+## What I Did
+
+- Checked my personal account security.
+- Looked for exposed information and data breaches.
+- Reviewed password security and MFA.
+- Identified and assessed potential risks.
+- Took action to improve my security.
+
+## What I Learned
+
+This project helped me understand how personal security assessments work and gave me practical experience with cybersecurity.
